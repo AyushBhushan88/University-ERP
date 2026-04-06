@@ -9,6 +9,7 @@ import {
 } from 'nest-keycloak-connect';
 import { PrismaService } from './common/prisma/prisma.service';
 import { OrganizationModule } from './organization/organization.module';
+import { StudentModule } from './student/student.module';
 
 @Module({
   imports: [
@@ -27,6 +28,7 @@ import { OrganizationModule } from './organization/organization.module';
       }),
     }),
     OrganizationModule,
+    StudentModule,
   ],
   providers: [
     PrismaService,

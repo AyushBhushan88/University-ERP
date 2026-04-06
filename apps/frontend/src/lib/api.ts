@@ -25,4 +25,9 @@ export const api = {
       method: "POST",
       body: JSON.stringify(data),
     }),
+  patch: (endpoint: string, data: any) =>
+    apiFetch(endpoint, {
+      method: "PATCH",
+      body: JSON.stringify(data),
+    }),
 };

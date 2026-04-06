@@ -36,6 +36,7 @@ model Program {
   department   Department @relation(fields: [departmentId], references: [id])
   departmentId String
   courses      Course[]
+  students     Student[]
   createdAt    DateTime   @default(now())
   updatedAt    DateTime   @updatedAt
 }
@@ -49,4 +50,37 @@ model Course {
   programId String
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+}
+
+enum EnrollmentStatus {
+  ACTIVE
+  SUSPENDED
+  GRADUATED
+  DROPPED
+}
+
+model Student {
+  id           String           @id @default(uuid())
+  keycloakId   String           @unique
+  studentId    String           @unique
+  status       EnrollmentStatus @default(ACTIVE)
+  program      Program          @relation(fields: [programId], references: [id])
+  programId    String
+  profile      StudentProfile?
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+}
+
+model StudentProfile {
+  id          String   @id @default(uuid())
+  firstName   String
+  lastName    String
+  email       String   @unique
+  phone       String?
+  address     String?
+  dateOfBirth DateTime?
+  student     Student  @relation(fields: [studentId], references: [id])
+  studentId   String   @unique
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
 }

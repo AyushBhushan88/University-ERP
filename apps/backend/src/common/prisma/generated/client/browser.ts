@@ -37,3 +37,13 @@ export type Program = Prisma.ProgramModel
  * 
  */
 export type Course = Prisma.CourseModel
+/**
+ * Model Student
+ * 
+ */
+export type Student = Prisma.StudentModel
+/**
+ * Model StudentProfile
+ * 
+ */
+export type StudentProfile = Prisma.StudentProfileModel
