@@ -41,17 +41,17 @@
 
 | REQ-ID | Phase | Status |
 |--------|-------|--------|
-| SIS-01 | | Pending |
-| SIS-02 | | Pending |
-| ADM-01 | | Pending |
-| ADM-02 | | Pending |
-| ACAD-01| | Pending |
-| ACAD-02| | Pending |
-| ATT-01 | | Pending |
-| ENR-01 | | Pending |
-| GRAD-01| | Pending |
-| FIN-01 | | Pending |
-| FIN-02 | | Pending |
+| SIS-01 | Phase 3 | Pending |
+| SIS-02 | Phase 3 | Pending |
+| ADM-01 | Phase 5 | Pending |
+| ADM-02 | Phase 5 | Pending |
+| ACAD-01| Phase 2 | Pending |
+| ACAD-02| Phase 4 | Pending |
+| ATT-01 | Phase 7 | Pending |
+| ENR-01 | Phase 6 | Pending |
+| GRAD-01| Phase 8 | Pending |
+| FIN-01 | Phase 9 | Pending |
+| FIN-02 | Phase 9 | Pending |
 
 ---
 *Last updated: 2026-04-06*
