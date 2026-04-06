@@ -73,7 +73,7 @@ export class OrganizationService {
   }
 
   // Courses
-  async createCourse(data: { name: string; code: string; credits: number; programId: string }) {
+  async createCourse(data: { name: string; code: string; credits: number; capacity?: number; programId: string }) {
     if (data.credits <= 0) throw new ConflictException('Credits must be positive');
     try {
       return await this.prisma.course.create({ data });
@@ -84,7 +84,13 @@ export class OrganizationService {
 
   async getAllCourses() {
     return this.prisma.course.findMany({
-      include: { program: true, lecturer: { include: { profile: true } } },
+      include: { 
+        program: true, 
+        lecturer: { include: { profile: true } },
+        _count: {
+          select: { enrollments: { where: { status: 'ENROLLED' } } }
+        }
+      },
     });
   }
 

@@ -19,6 +19,15 @@ export const EnrollmentStatus = {
 export type EnrollmentStatus = (typeof EnrollmentStatus)[keyof typeof EnrollmentStatus]
 
 
+export const CourseEnrollmentStatus = {
+  ENROLLED: 'ENROLLED',
+  DROPPED: 'DROPPED',
+  COMPLETED: 'COMPLETED'
+} as const
+
+export type CourseEnrollmentStatus = (typeof CourseEnrollmentStatus)[keyof typeof CourseEnrollmentStatus]
+
+
 export const StaffStatus = {
   ACTIVE: 'ACTIVE',
   ON_LEAVE: 'ON_LEAVE',

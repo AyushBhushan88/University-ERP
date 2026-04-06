@@ -10,6 +10,8 @@ export function Sidebar() {
     { name: "Students", href: "/students", icon: Users },
     { name: "Faculty", href: "/faculty", icon: Users },
     { name: "My Profile", href: "/portal/profile", icon: Users },
+    { name: "Course Registration", href: "/portal/enrollment", icon: GraduationCap },
+    { name: "My Schedule", href: "/portal/schedule", icon: LayoutDashboard },
     { name: "My Faculty Profile", href: "/portal/staff-profile", icon: Users },
     { name: "Courses", href: "/courses", icon: GraduationCap },
     { name: "Admissions", href: "/admissions/admin", icon: LayoutDashboard },

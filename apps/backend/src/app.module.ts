@@ -12,6 +12,7 @@ import { OrganizationModule } from './organization/organization.module';
 import { StudentModule } from './student/student.module';
 import { StaffModule } from './staff/staff.module';
 import { AdmissionsModule } from './admissions/admissions.module';
+import { EnrollmentModule } from './enrollment/enrollment.module';
 
 @Module({
   imports: [
@@ -33,6 +34,7 @@ import { AdmissionsModule } from './admissions/admissions.module';
     StudentModule,
     StaffModule,
     AdmissionsModule,
+    EnrollmentModule,
   ],
   providers: [
     PrismaService,

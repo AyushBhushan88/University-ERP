@@ -14,9 +14,10 @@ export class CoursesController {
 
   @Post()
   @Roles({ roles: ['realm:Admin', 'realm:Registrar'] })
-  async create(@Body() data: { name: string; code: string; credits: number; programId: string }) {
+  async create(@Body() data: { name: string; code: string; credits: number; capacity?: number; programId: string }) {
     return this.orgService.createCourse(data);
   }
+
 
   @Get('program/:programId')
   @Public()

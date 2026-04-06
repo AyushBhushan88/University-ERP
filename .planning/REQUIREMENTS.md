@@ -48,7 +48,7 @@
 | ACAD-01| Phase 2 | Completed (2026-04-06) |
 | ACAD-02| Phase 4 | Completed (2026-04-06) |
 | ATT-01 | Phase 7 | Pending |
-| ENR-01 | Phase 6 | Pending |
+| ENR-01 | Phase 6 | Completed (2026-04-06) |
 | GRAD-01| Phase 8 | Pending |
 | FIN-01 | Phase 9 | Pending |
 | FIN-02 | Phase 9 | Pending |

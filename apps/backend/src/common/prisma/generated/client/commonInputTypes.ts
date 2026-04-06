@@ -137,6 +137,23 @@ export type IntWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedIntFilter<$PrismaModel>
 }
 
+export type EnumCourseEnrollmentStatusFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseEnrollmentStatus | Prisma.EnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseEnrollmentStatusFilter<$PrismaModel> | $Enums.CourseEnrollmentStatus
+}
+
+export type EnumCourseEnrollmentStatusWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseEnrollmentStatus | Prisma.EnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseEnrollmentStatusWithAggregatesFilter<$PrismaModel> | $Enums.CourseEnrollmentStatus
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumCourseEnrollmentStatusFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumCourseEnrollmentStatusFilter<$PrismaModel>
+}
+
 export type EnumApplicationStatusFilter<$PrismaModel = never> = {
   equals?: $Enums.ApplicationStatus | Prisma.EnumApplicationStatusFieldRefInput<$PrismaModel>
   in?: $Enums.ApplicationStatus[] | Prisma.ListEnumApplicationStatusFieldRefInput<$PrismaModel>
@@ -364,6 +381,23 @@ export type NestedFloatFilter<$PrismaModel = never> = {
   gt?: number | Prisma.FloatFieldRefInput<$PrismaModel>
   gte?: number | Prisma.FloatFieldRefInput<$PrismaModel>
   not?: Prisma.NestedFloatFilter<$PrismaModel> | number
+}
+
+export type NestedEnumCourseEnrollmentStatusFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseEnrollmentStatus | Prisma.EnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseEnrollmentStatusFilter<$PrismaModel> | $Enums.CourseEnrollmentStatus
+}
+
+export type NestedEnumCourseEnrollmentStatusWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseEnrollmentStatus | Prisma.EnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseEnrollmentStatus[] | Prisma.ListEnumCourseEnrollmentStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseEnrollmentStatusWithAggregatesFilter<$PrismaModel> | $Enums.CourseEnrollmentStatus
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumCourseEnrollmentStatusFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumCourseEnrollmentStatusFilter<$PrismaModel>
 }
 
 export type NestedEnumApplicationStatusFilter<$PrismaModel = never> = {

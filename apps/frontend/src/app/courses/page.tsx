@@ -9,6 +9,7 @@ export default function CoursesPage() {
   const [name, setName] = useState('');
   const [code, setCode] = useState('');
   const [credits, setCredits] = useState(3);
+  const [capacity, setCapacity] = useState(30);
   const [programId, setProgramId] = useState('');
   const [error, setError] = useState('');
 
@@ -32,10 +33,11 @@ export default function CoursesPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     try {
-      await api.post('/courses', { name, code, credits: Number(credits), programId });
+      await api.post('/courses', { name, code, credits: Number(credits), capacity: Number(capacity), programId });
       setName('');
       setCode('');
       setCredits(3);
+      setCapacity(30);
       setProgramId('');
       loadData();
     } catch (err: any) {
@@ -88,6 +90,15 @@ export default function CoursesPage() {
               min="1"
               style={{ padding: '8px', width: '80px' }}
             />
+            <input 
+              type="number" 
+              placeholder="Capacity" 
+              value={capacity} 
+              onChange={(e) => setCapacity(Number(e.target.value))} 
+              required 
+              min="1"
+              style={{ padding: '8px', width: '80px' }}
+            />
           </div>
           <button type="submit" style={{ padding: '10px', backgroundColor: '#3498db', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
             Create Course
@@ -103,6 +114,7 @@ export default function CoursesPage() {
               <th style={{ padding: '10px' }}>Code</th>
               <th style={{ padding: '10px' }}>Name</th>
               <th style={{ padding: '10px' }}>Credits</th>
+              <th style={{ padding: '10px' }}>Capacity</th>
               <th style={{ padding: '10px' }}>Program</th>
             </tr>
           </thead>
@@ -112,6 +124,7 @@ export default function CoursesPage() {
                 <td style={{ padding: '10px', fontWeight: 'bold' }}>{c.code}</td>
                 <td style={{ padding: '10px' }}>{c.name}</td>
                 <td style={{ padding: '10px' }}>{c.credits}</td>
+                <td style={{ padding: '10px' }}>{c.capacity}</td>
                 <td style={{ padding: '10px' }}>{c.program?.name}</td>
               </tr>
             ))}
