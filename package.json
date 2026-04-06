@@ -1,6 +1,7 @@
 {
   "name": "university-erp",
   "private": true,
+  "packageManager": "npm@10.2.4",
   "scripts": {
     "build": "turbo build",
     "dev": "turbo dev",

@@ -1,0 +1,28 @@
+import Link from "next/link";
+import { LayoutDashboard, GraduationCap, Building2, Users } from "lucide-react";
+
+export function Sidebar() {
+  const menuItems = [
+    { name: "Dashboard", href: "/", icon: LayoutDashboard },
+    { name: "Faculties", href: "/faculties", icon: Building2 },
+    { name: "Departments", href: "/departments", icon: Building2 },
+    { name: "Students", href: "/students", icon: Users },
+    { name: "Courses", href: "/courses", icon: GraduationCap },
+  ];
+
+  return (
+    <aside className="sidebar">
+      <h2>University ERP</h2>
+      <nav className="sidebar-nav">
+        {menuItems.map((item) => (
+          <Link key={item.name} href={item.href}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+              <item.icon size={18} />
+              {item.name}
+            </div>
+          </Link>
+        ))}
+      </nav>
+    </aside>
+  );
+}

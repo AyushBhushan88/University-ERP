@@ -1,0 +1,29 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-7-client-config
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/common/prisma/generated/client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Faculty {
+  id          String       @id @default(uuid())
+  name        String       @unique
+  description String?
+  departments Department[]
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+}
+
+model Department {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  faculty   Faculty  @relation(fields: [facultyId], references: [id])
+  facultyId String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

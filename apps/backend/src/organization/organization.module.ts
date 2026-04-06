@@ -1,0 +1,13 @@
+import { Module, Global } from '@nestjs/common';
+import { FacultiesController } from './controllers/faculties.controller';
+import { DepartmentsController } from './controllers/departments.controller';
+import { OrganizationService } from './services/organization.service';
+import { PrismaService } from '../common/prisma/prisma.service';
+
+@Global()
+@Module({
+  controllers: [FacultiesController, DepartmentsController],
+  providers: [OrganizationService, PrismaService],
+  exports: [OrganizationService],
+})
+export class OrganizationModule {}

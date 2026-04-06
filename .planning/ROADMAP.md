@@ -117,7 +117,7 @@ This roadmap outlines the phased delivery of the University ERP system, moving f
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Setup & Identity Foundation | 0/1 | Not started | - |
+| 1. Setup & Identity Foundation | 3/3 | Completed | 2026-04-06 |
 | 2. Academic Registry (Catalog) | 0/1 | Not started | - |
 | 3. Student Core (SIS) | 0/1 | Not started | - |
 | 4. Faculty & Staff Management | 0/1 | Not started | - |

@@ -10,15 +10,18 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "react": "^18",
-    "react-dom": "^18",
-    "next": "15.0.0-canary.0"
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.7.0",
+    "next": "^15.0.0-canary.0",
+    "react": "^19.0.0-rc-f994737d14-20240522",
+    "react-dom": "^19.0.0-rc-f994737d14-20240522",
+    "tailwind-merge": "^3.5.0"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "typescript": "^5",
     "vitest": "^1.6.0"
   }
 }
