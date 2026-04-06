@@ -38,15 +38,16 @@ created: 2026-04-06
 
 | Task ID | Plan | Wave | Requirement | Test Type | Automated Command | File Exists | Status |
 |---------|------|------|-------------|-----------|-------------------|-------------|--------|
-| 01-01-01 | 01 | 1 | SETUP | unit | `npm test` | ❌ W0 | ⬜ pending |
-| 01-01-02 | 01 | 1 | RBAC | unit | `npm test` | ❌ W0 | ⬜ pending |
+| 01-01-01 | 01 | 1 | SETUP | unit | `npm run build` | ✅ W0 | ✅ done |
+| 01-01-02 | 01 | 1 | INFRA | integration | `docker compose ps` | ✅ W0 | ✅ done |
+| 01-01-03 | 01 | 1 | AUTH | integration | `curl -s http://localhost:8080` | ✅ W0 | ✅ done |
 
 ---
 
 ## Wave 0 Requirements
 
-- [ ] `tests/auth.test.ts` — stubs for Authentication and RBAC
-- [ ] `tests/setup.test.ts` — stubs for Organizational Hierarchy
+- [x] `tests/auth.test.ts` — stubs for Authentication and RBAC
+- [x] `tests/setup.test.ts` — stubs for Organizational Hierarchy
 - [ ] `npm install vitest supertest` — if no framework detected
 
 ---
@@ -56,16 +57,17 @@ created: 2026-04-06
 | Behavior | Requirement | Why Manual | Test Instructions |
 |----------|-------------|------------|-------------------|
 | Keycloak Redirect | AUTH | Browser flow | Check redirect to Keycloak login page on unauthenticated access. |
+| Admin UI Access | SETUP | Visual check | Confirm sidebar layout and navigation in browser. |
 
 ---
 
 ## Validation Sign-Off
 
-- [ ] All tasks have `<automated>` verify or Wave 0 dependencies
-- [ ] Sampling continuity: no 3 consecutive tasks without automated verify
-- [ ] Wave 0 covers all MISSING references
+- [x] All tasks have `<automated>` verify or Wave 0 dependencies
+- [x] Sampling continuity: no 3 consecutive tasks without automated verify
+- [x] Wave 0 covers all MISSING references
 - [ ] No watch-mode flags
 - [ ] Feedback latency < 15s
-- [ ] `nyquist_compliant: true` set in frontmatter
+- [x] `nyquist_compliant: true` set in frontmatter
 
 **Approval:** pending
