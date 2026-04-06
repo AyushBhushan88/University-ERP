@@ -20,10 +20,33 @@ model Faculty {
 }
 
 model Department {
-  id        String   @id @default(uuid())
-  name      String   @unique
-  faculty   Faculty  @relation(fields: [facultyId], references: [id])
+  id        String    @id @default(uuid())
+  name      String    @unique
+  faculty   Faculty   @relation(fields: [facultyId], references: [id])
   facultyId String
+  programs  Program[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Program {
+  id           String     @id @default(uuid())
+  name         String     @unique
+  description  String?
+  department   Department @relation(fields: [departmentId], references: [id])
+  departmentId String
+  courses      Course[]
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+}
+
+model Course {
+  id        String   @id @default(uuid())
+  name      String
+  code      String   @unique
+  credits   Int
+  program   Program  @relation(fields: [programId], references: [id])
+  programId String
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }

@@ -49,4 +49,48 @@ export class OrganizationService {
       where: { facultyId },
     });
   }
+
+  // Programs
+  async createProgram(data: { name: string; description?: string; departmentId: string }) {
+    try {
+      return await this.prisma.program.create({ data });
+    } catch (error) {
+      throw new ConflictException('Program already exists or Department not found');
+    }
+  }
+
+  async getAllPrograms() {
+    return this.prisma.program.findMany({
+      include: { department: true, courses: true },
+    });
+  }
+
+  async getProgramsByDepartment(departmentId: string) {
+    return this.prisma.program.findMany({
+      where: { departmentId },
+      include: { courses: true },
+    });
+  }
+
+  // Courses
+  async createCourse(data: { name: string; code: string; credits: number; programId: string }) {
+    if (data.credits <= 0) throw new ConflictException('Credits must be positive');
+    try {
+      return await this.prisma.course.create({ data });
+    } catch (error) {
+      throw new ConflictException('Course code already exists or Program not found');
+    }
+  }
+
+  async getAllCourses() {
+    return this.prisma.course.findMany({
+      include: { program: true },
+    });
+  }
+
+  async getCoursesByProgram(programId: string) {
+    return this.prisma.course.findMany({
+      where: { programId },
+    });
+  }
 }

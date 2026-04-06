@@ -49,3 +49,13 @@ export type Faculty = Prisma.FacultyModel
  * 
  */
 export type Department = Prisma.DepartmentModel
+/**
+ * Model Program
+ * 
+ */
+export type Program = Prisma.ProgramModel
+/**
+ * Model Course
+ * 
+ */
+export type Course = Prisma.CourseModel

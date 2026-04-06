@@ -10,4 +10,6 @@
  */
 export type * from './models/Faculty'
 export type * from './models/Department'
+export type * from './models/Program'
+export type * from './models/Course'
 export type * from './commonInputTypes'
