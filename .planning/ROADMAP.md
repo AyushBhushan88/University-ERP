@@ -4,10 +4,10 @@ This roadmap outlines the phased delivery of the University ERP system, moving f
 
 ## Phases
 
-- [ ] **Phase 1: Setup & Identity Foundation** - Establish the secure environment, RBAC, and organizational hierarchy.
-- [ ] **Phase 2: Academic Registry (Catalog)** - Define programs, courses, and the central academic catalog.
-- [ ] **Phase 3: Student Core (SIS)** - Implement central student records and the student self-service portal.
-- [ ] **Phase 4: Faculty & Staff Management** - Manage faculty profiles and departmental affiliations.
+- [x] **Phase 1: Setup & Identity Foundation** - Establish the secure environment, RBAC, and organizational hierarchy.
+- [x] **Phase 2: Academic Registry (Catalog)** - Define programs, courses, and the central academic catalog.
+- [x] **Phase 3: Student Core (SIS)** - Implement central student records and the student self-service portal.
+- [x] **Phase 4: Faculty & Staff Management** - Manage faculty profiles and departmental affiliations.
 - [ ] **Phase 5: Admissions Workflow** - Implement the application portal and administrative review process.
 - [ ] **Phase 6: Enrollment Engine** - Build the high-concurrency course registration system.
 - [ ] **Phase 7: Academic Delivery (Attendance)** - Enable faculty-led attendance tracking and student monitoring.
@@ -118,9 +118,9 @@ This roadmap outlines the phased delivery of the University ERP system, moving f
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Setup & Identity Foundation | 3/3 | Completed | 2026-04-06 |
-| 2. Academic Registry (Catalog) | 0/1 | Not started | - |
-| 3. Student Core (SIS) | 0/1 | Not started | - |
-| 4. Faculty & Staff Management | 0/1 | Not started | - |
+| 2. Academic Registry (Catalog) | 2/2 | Completed | 2026-04-06 |
+| 3. Student Core (SIS) | 2/2 | Completed | 2026-04-06 |
+| 4. Faculty & Staff Management | 1/1 | Completed | 2026-04-06 |
 | 5. Admissions Workflow | 0/1 | Not started | - |
 | 6. Enrollment Engine | 0/1 | Not started | - |
 | 7. Academic Delivery (Attendance) | 0/1 | Not started | - |

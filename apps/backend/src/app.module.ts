@@ -10,6 +10,7 @@ import {
 import { PrismaService } from './common/prisma/prisma.service';
 import { OrganizationModule } from './organization/organization.module';
 import { StudentModule } from './student/student.module';
+import { StaffModule } from './staff/staff.module';
 
 @Module({
   imports: [
@@ -29,6 +30,7 @@ import { StudentModule } from './student/student.module';
     }),
     OrganizationModule,
     StudentModule,
+    StaffModule,
   ],
   providers: [
     PrismaService,

@@ -84,7 +84,7 @@ export class OrganizationService {
 
   async getAllCourses() {
     return this.prisma.course.findMany({
-      include: { program: true },
+      include: { program: true, lecturer: { include: { profile: true } } },
     });
   }
 

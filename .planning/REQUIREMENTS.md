@@ -41,12 +41,12 @@
 
 | REQ-ID | Phase | Status |
 |--------|-------|--------|
-| SIS-01 | Phase 3 | Pending |
-| SIS-02 | Phase 3 | Pending |
+| SIS-01 | Phase 3 | Completed (2026-04-06) |
+| SIS-02 | Phase 3 | Completed (2026-04-06) |
 | ADM-01 | Phase 5 | Pending |
 | ADM-02 | Phase 5 | Pending |
-| ACAD-01| Phase 2 | Pending |
-| ACAD-02| Phase 4 | Pending |
+| ACAD-01| Phase 2 | Completed (2026-04-06) |
+| ACAD-02| Phase 4 | Completed (2026-04-06) |
 | ATT-01 | Phase 7 | Pending |
 | ENR-01 | Phase 6 | Pending |
 | GRAD-01| Phase 8 | Pending |

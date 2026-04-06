@@ -30,4 +30,5 @@ export const api = {
       method: "PATCH",
       body: JSON.stringify(data),
     }),
+  delete: (endpoint: string) => apiFetch(endpoint, { method: "DELETE" }),
 };

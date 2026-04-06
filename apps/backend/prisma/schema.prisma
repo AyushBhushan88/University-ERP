@@ -25,6 +25,7 @@ model Department {
   faculty   Faculty   @relation(fields: [facultyId], references: [id])
   facultyId String
   programs  Program[]
+  staff     Staff[]
   createdAt DateTime  @default(now())
   updatedAt DateTime  @updatedAt
 }
@@ -42,14 +43,16 @@ model Program {
 }
 
 model Course {
-  id        String   @id @default(uuid())
-  name      String
-  code      String   @unique
-  credits   Int
-  program   Program  @relation(fields: [programId], references: [id])
-  programId String
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  id         String   @id @default(uuid())
+  name       String
+  code       String   @unique
+  credits    Int
+  program    Program  @relation(fields: [programId], references: [id])
+  programId  String
+  lecturer   Staff?   @relation(fields: [lecturerId], references: [id])
+  lecturerId String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
 }
 
 enum EnrollmentStatus {
@@ -57,6 +60,48 @@ enum EnrollmentStatus {
   SUSPENDED
   GRADUATED
   DROPPED
+}
+
+enum StaffStatus {
+  ACTIVE
+  ON_LEAVE
+  TERMINATED
+}
+
+enum StaffDesignation {
+  PROFESSOR
+  ASSOCIATE_PROFESSOR
+  ASSISTANT_PROFESSOR
+  LECTURER
+  INSTRUCTOR
+}
+
+model Staff {
+  id           String           @id @default(uuid())
+  keycloakId   String           @unique
+  staffId      String           @unique
+  status       StaffStatus      @default(ACTIVE)
+  designation  StaffDesignation
+  department   Department       @relation(fields: [departmentId], references: [id])
+  departmentId String
+  courses      Course[]
+  profile      StaffProfile?
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+}
+
+model StaffProfile {
+  id        String   @id @default(uuid())
+  firstName String
+  lastName  String
+  email     String   @unique
+  phone     String?
+  address   String?
+  bio       String?
+  staff     Staff    @relation(fields: [staffId], references: [id])
+  staffId   String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }
 
 model Student {

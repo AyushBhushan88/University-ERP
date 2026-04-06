@@ -137,6 +137,40 @@ export type IntWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedIntFilter<$PrismaModel>
 }
 
+export type EnumStaffStatusFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffStatus | Prisma.EnumStaffStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffStatusFilter<$PrismaModel> | $Enums.StaffStatus
+}
+
+export type EnumStaffDesignationFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffDesignation | Prisma.EnumStaffDesignationFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffDesignationFilter<$PrismaModel> | $Enums.StaffDesignation
+}
+
+export type EnumStaffStatusWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffStatus | Prisma.EnumStaffStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffStatusWithAggregatesFilter<$PrismaModel> | $Enums.StaffStatus
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumStaffStatusFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumStaffStatusFilter<$PrismaModel>
+}
+
+export type EnumStaffDesignationWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffDesignation | Prisma.EnumStaffDesignationFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffDesignationWithAggregatesFilter<$PrismaModel> | $Enums.StaffDesignation
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumStaffDesignationFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumStaffDesignationFilter<$PrismaModel>
+}
+
 export type EnumEnrollmentStatusFilter<$PrismaModel = never> = {
   equals?: $Enums.EnrollmentStatus | Prisma.EnumEnrollmentStatusFieldRefInput<$PrismaModel>
   in?: $Enums.EnrollmentStatus[] | Prisma.ListEnumEnrollmentStatusFieldRefInput<$PrismaModel>
@@ -313,6 +347,40 @@ export type NestedFloatFilter<$PrismaModel = never> = {
   gt?: number | Prisma.FloatFieldRefInput<$PrismaModel>
   gte?: number | Prisma.FloatFieldRefInput<$PrismaModel>
   not?: Prisma.NestedFloatFilter<$PrismaModel> | number
+}
+
+export type NestedEnumStaffStatusFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffStatus | Prisma.EnumStaffStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffStatusFilter<$PrismaModel> | $Enums.StaffStatus
+}
+
+export type NestedEnumStaffDesignationFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffDesignation | Prisma.EnumStaffDesignationFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffDesignationFilter<$PrismaModel> | $Enums.StaffDesignation
+}
+
+export type NestedEnumStaffStatusWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffStatus | Prisma.EnumStaffStatusFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffStatus[] | Prisma.ListEnumStaffStatusFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffStatusWithAggregatesFilter<$PrismaModel> | $Enums.StaffStatus
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumStaffStatusFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumStaffStatusFilter<$PrismaModel>
+}
+
+export type NestedEnumStaffDesignationWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.StaffDesignation | Prisma.EnumStaffDesignationFieldRefInput<$PrismaModel>
+  in?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  notIn?: $Enums.StaffDesignation[] | Prisma.ListEnumStaffDesignationFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumStaffDesignationWithAggregatesFilter<$PrismaModel> | $Enums.StaffDesignation
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumStaffDesignationFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumStaffDesignationFilter<$PrismaModel>
 }
 
 export type NestedEnumEnrollmentStatusFilter<$PrismaModel = never> = {

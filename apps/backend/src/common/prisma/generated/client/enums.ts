@@ -17,3 +17,23 @@ export const EnrollmentStatus = {
 } as const
 
 export type EnrollmentStatus = (typeof EnrollmentStatus)[keyof typeof EnrollmentStatus]
+
+
+export const StaffStatus = {
+  ACTIVE: 'ACTIVE',
+  ON_LEAVE: 'ON_LEAVE',
+  TERMINATED: 'TERMINATED'
+} as const
+
+export type StaffStatus = (typeof StaffStatus)[keyof typeof StaffStatus]
+
+
+export const StaffDesignation = {
+  PROFESSOR: 'PROFESSOR',
+  ASSOCIATE_PROFESSOR: 'ASSOCIATE_PROFESSOR',
+  ASSISTANT_PROFESSOR: 'ASSISTANT_PROFESSOR',
+  LECTURER: 'LECTURER',
+  INSTRUCTOR: 'INSTRUCTOR'
+} as const
+
+export type StaffDesignation = (typeof StaffDesignation)[keyof typeof StaffDesignation]

@@ -8,7 +8,9 @@ export function Sidebar() {
     { name: "Departments", href: "/departments", icon: Building2 },
     { name: "Programs", href: "/programs", icon: LayoutDashboard },
     { name: "Students", href: "/students", icon: Users },
+    { name: "Faculty", href: "/faculty", icon: Users },
     { name: "My Profile", href: "/portal/profile", icon: Users },
+    { name: "My Faculty Profile", href: "/portal/staff-profile", icon: Users },
     { name: "Courses", href: "/courses", icon: GraduationCap },
   ];
 
