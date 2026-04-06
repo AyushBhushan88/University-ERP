@@ -11,6 +11,7 @@ import { PrismaService } from './common/prisma/prisma.service';
 import { OrganizationModule } from './organization/organization.module';
 import { StudentModule } from './student/student.module';
 import { StaffModule } from './staff/staff.module';
+import { AdmissionsModule } from './admissions/admissions.module';
 
 @Module({
   imports: [
@@ -31,6 +32,7 @@ import { StaffModule } from './staff/staff.module';
     OrganizationModule,
     StudentModule,
     StaffModule,
+    AdmissionsModule,
   ],
   providers: [
     PrismaService,

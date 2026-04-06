@@ -55,6 +55,7 @@ export const ModelName = {
   Department: 'Department',
   Program: 'Program',
   Course: 'Course',
+  Application: 'Application',
   Staff: 'Staff',
   StaffProfile: 'StaffProfile',
   Student: 'Student',
@@ -123,6 +124,23 @@ export const CourseScalarFieldEnum = {
 } as const
 
 export type CourseScalarFieldEnum = (typeof CourseScalarFieldEnum)[keyof typeof CourseScalarFieldEnum]
+
+
+export const ApplicationScalarFieldEnum = {
+  id: 'id',
+  firstName: 'firstName',
+  lastName: 'lastName',
+  email: 'email',
+  phone: 'phone',
+  programId: 'programId',
+  status: 'status',
+  documents: 'documents',
+  reviewNotes: 'reviewNotes',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ApplicationScalarFieldEnum = (typeof ApplicationScalarFieldEnum)[keyof typeof ApplicationScalarFieldEnum]
 
 
 export const StaffScalarFieldEnum = {

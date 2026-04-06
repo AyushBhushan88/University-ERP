@@ -38,6 +38,7 @@ model Program {
   departmentId String
   courses      Course[]
   students     Student[]
+  applications Application[]
   createdAt    DateTime   @default(now())
   updatedAt    DateTime   @updatedAt
 }
@@ -74,6 +75,28 @@ enum StaffDesignation {
   ASSISTANT_PROFESSOR
   LECTURER
   INSTRUCTOR
+}
+
+enum ApplicationStatus {
+  SUBMITTED
+  UNDER_REVIEW
+  ACCEPTED
+  REJECTED
+}
+
+model Application {
+  id            String            @id @default(uuid())
+  firstName     String
+  lastName      String
+  email         String
+  phone         String
+  program       Program           @relation(fields: [programId], references: [id])
+  programId     String
+  status        ApplicationStatus @default(SUBMITTED)
+  documents     String[]          @default([])
+  reviewNotes   String?
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
 }
 
 model Staff {

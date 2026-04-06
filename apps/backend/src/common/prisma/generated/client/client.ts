@@ -60,6 +60,11 @@ export type Program = Prisma.ProgramModel
  */
 export type Course = Prisma.CourseModel
 /**
+ * Model Application
+ * 
+ */
+export type Application = Prisma.ApplicationModel
+/**
  * Model Staff
  * 
  */

@@ -37,3 +37,13 @@ export const StaffDesignation = {
 } as const
 
 export type StaffDesignation = (typeof StaffDesignation)[keyof typeof StaffDesignation]
+
+
+export const ApplicationStatus = {
+  SUBMITTED: 'SUBMITTED',
+  UNDER_REVIEW: 'UNDER_REVIEW',
+  ACCEPTED: 'ACCEPTED',
+  REJECTED: 'REJECTED'
+} as const
+
+export type ApplicationStatus = (typeof ApplicationStatus)[keyof typeof ApplicationStatus]

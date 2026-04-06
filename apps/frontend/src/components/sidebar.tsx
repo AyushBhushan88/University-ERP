@@ -12,6 +12,8 @@ export function Sidebar() {
     { name: "My Profile", href: "/portal/profile", icon: Users },
     { name: "My Faculty Profile", href: "/portal/staff-profile", icon: Users },
     { name: "Courses", href: "/courses", icon: GraduationCap },
+    { name: "Admissions", href: "/admissions/admin", icon: LayoutDashboard },
+    { name: "Apply Now", href: "/admissions/apply", icon: GraduationCap },
   ];
 
   return (

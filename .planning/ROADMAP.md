@@ -8,7 +8,7 @@ This roadmap outlines the phased delivery of the University ERP system, moving f
 - [x] **Phase 2: Academic Registry (Catalog)** - Define programs, courses, and the central academic catalog.
 - [x] **Phase 3: Student Core (SIS)** - Implement central student records and the student self-service portal.
 - [x] **Phase 4: Faculty & Staff Management** - Manage faculty profiles and departmental affiliations.
-- [ ] **Phase 5: Admissions Workflow** - Implement the application portal and administrative review process.
+- [x] **Phase 5: Admissions Workflow** - Implement the application portal and administrative review process.
 - [ ] **Phase 6: Enrollment Engine** - Build the high-concurrency course registration system.
 - [ ] **Phase 7: Academic Delivery (Attendance)** - Enable faculty-led attendance tracking and student monitoring.
 - [ ] **Phase 8: Results & Transcripts** - Manage grade entry, GPA calculation, and transcript generation.
@@ -121,7 +121,7 @@ This roadmap outlines the phased delivery of the University ERP system, moving f
 | 2. Academic Registry (Catalog) | 2/2 | Completed | 2026-04-06 |
 | 3. Student Core (SIS) | 2/2 | Completed | 2026-04-06 |
 | 4. Faculty & Staff Management | 1/1 | Completed | 2026-04-06 |
-| 5. Admissions Workflow | 0/1 | Not started | - |
+| 5. Admissions Workflow | 1/1 | Completed | 2026-04-06 |
 | 6. Enrollment Engine | 0/1 | Not started | - |
 | 7. Academic Delivery (Attendance) | 0/1 | Not started | - |
 | 8. Results & Transcripts | 0/1 | Not started | - |

@@ -43,8 +43,8 @@
 |--------|-------|--------|
 | SIS-01 | Phase 3 | Completed (2026-04-06) |
 | SIS-02 | Phase 3 | Completed (2026-04-06) |
-| ADM-01 | Phase 5 | Pending |
-| ADM-02 | Phase 5 | Pending |
+| ADM-01 | Phase 5 | Completed (2026-04-06) |
+| ADM-02 | Phase 5 | Completed (2026-04-06) |
 | ACAD-01| Phase 2 | Completed (2026-04-06) |
 | ACAD-02| Phase 4 | Completed (2026-04-06) |
 | ATT-01 | Phase 7 | Pending |
